@@ -1,0 +1,31 @@
+{
+  "bot_type": "MAIN_BOT",
+  "port": 8081,
+  "schedule_group": "GROUP-NAME",
+  "enable_spy": true,
+  "paths": {
+    "users_file": "./data/users.txt",
+    "prefs_file": "./data/prefs.json",
+    "state_file": "./data/state.json",
+    "hw_file": "./data/homework.json",
+    "json_path": "./data/schedule.json",
+    "local_html": "./data/schedule.html",
+    "history_dir": "./data/history",
+    "overrides_file": "./data/overrides.json"
+  },
+  "urls": {
+    "schedule_url": "https://example.org/schedule",
+    "web_app_url": "https://example.github.io/your-web-app/",
+    "hw_app_url": "https://example.github.io/your-hw-app/"
+  },
+  "github_owner": "your-github-username",
+  "extra_schedules": {
+    "extra_key": {
+      "name": "Додатковий курс",
+      "url": "https://example.org/extra-schedule",
+      "json_path": "./data/schedule_extra.json",
+      "local_html": "./data/extra.html",
+      "group": "Додатковий курс"
+    }
+  }
+}

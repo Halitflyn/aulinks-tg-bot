@@ -1,0 +1,5 @@
+{
+  "token": "YOUR_BOT_TOKEN",
+  "admin_id": "YOUR_ADMIN_ID",
+  "github_token": "YOUR_GITHUB_PAT"
+}
